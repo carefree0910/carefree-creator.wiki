@@ -1,3 +1,5 @@
+![social-image](https://user-images.githubusercontent.com/15677328/234448659-76196d03-6196-4a5f-9dff-27e0ce4309b1.jpg)
+
 # 🎉🎉 The Frontend Codes are Open Sourced! 🎉🎉
 
 ## [`carefree-drawboard`](https://github.com/carefree0910/carefree-drawboard) 🎨 is an Infinite Drawboard in `Python`, hope you enjoy it!
@@ -103,7 +105,7 @@ It might be fair to consider this as:
 
 Since `carefree-creator` is a (fairly) stand-alone FastAPI service, it is possible to use our hosted **WebUI** along with your local server. In fact, we've already provided a switch for you:
 
-![use-local-server](./static/images/use-local-server.png)
+<img width="669" alt="use-local-server" src="https://user-images.githubusercontent.com/15677328/234448729-7622f87b-d396-481e-96ce-649703c913a4.png">
 
 > The left-most, hand drawing cat is my creation, and `carefree-creator` helped me 'beautify' it a little bit on the right 🤣.
 > 
@@ -124,11 +126,11 @@ Image generating features really opens a brand new world for someone who wants t
 
 The features listed in this section hide behind that picture-icon on the left:
 
-![image-generating-icon](./static/images/image-generating-icon.png)
+<img width="379" alt="image-generating-icon" src="https://user-images.githubusercontent.com/15677328/234448863-76a83989-62ef-4d0c-8aa9-1663a97ee2e9.png">
 
 ## Text to Image
 
-This is the most basic and foundamental feature:
+This is the most basic and fundamental feature:
 
 ![Text to Image](https://github.com/carefree0910/datasets/releases/download/static/text_to_image.gif)
 
@@ -147,23 +149,23 @@ And as you can see, there are some other options as well - we will cover most of
 
 A very powerful feature that we support is to generate variations. Let's say you generated a nice portrait of `komeiji koishi`:
 
-![komeiji koishi](./static/images/koishi0.jpg)
+![koishi0](https://user-images.githubusercontent.com/15677328/234448966-30251487-9b68-4d5f-9ced-af4bf6b4b6dd.jpg)
 
 As I've already highlighted, there is a panel called **Variation Generation**. You can simply click the `Generate` button in it and see what happens:
 
-![komeiji koishi](./static/images/koishi1.jpg)
+![koishi1](https://user-images.githubusercontent.com/15677328/234448991-2b76f7db-f759-4dd4-980d-e205cf50dc63.jpg)
 
 Another `komeiji koishi` appears!
 
 You might have noticed that you can adjust the `Fidelity` of the variation, it indicates how 'similar' the generated image will be to the original image. By lowering it a little bit, you can get even more interesting results:
 
-![komeiji koishi](./static/images/koishi2.jpg)
+![koishi2](https://user-images.githubusercontent.com/15677328/234449019-aad3c101-15bc-44d3-8c9b-802085ff2880.jpg)
 
 Cool!
 
 And why not generate variations based on the generated variations:
 
-![komeiji koishi](./static/images/koishi3.jpg)
+![koishi3](https://user-images.githubusercontent.com/15677328/234449088-e3939dff-fea8-47ed-95db-998a62664288.jpg)
 
 The last `komeiji koishi` somehow mimics the art style of `ZUN` 😆!
 
@@ -176,19 +178,19 @@ The last `komeiji koishi` somehow mimics the art style of `ZUN` 😆!
 
 We support 'translating' any sketches to images with the given prompt. Although it is not required, we recommend adding an 'Empty Node' (with the 'plus' icon on the top) as a 'canvas' for you to draw on:
 
-![add-empty-node](./static/images/sketch0.png)
+<img width="942" alt="sketch0" src="https://user-images.githubusercontent.com/15677328/234449114-14fde5b5-2129-4862-92a0-b2a43ca81df4.png">
 
 > You might notice that there is an `Outpainting` panel on the left when you select an Empty Node. We will cover its usage in [this section](#outpainting-experimental).
 
 After our 'canvas' is ready, you can trigger the 'brush' and start drawing!
 
-![drawing](./static/images/sketch1.png)
+<img width="941" alt="sketch1" src="https://user-images.githubusercontent.com/15677328/234449128-30a8f75e-48cf-4730-bcca-f407388a3f09.png">
 
 > The position doesn't really matter, we will always center your sketch before uploading it to our server 😉.
 
 Once you are satisfied with your wonderful sketch, click the `Finish` button on the right, your drawing will then turn into a selectable Node, and an `Image Translation` panel will appear on the left:
 
-![image-translation](./static/images/sketch2.png)
+<img width="942" alt="sketch2" src="https://user-images.githubusercontent.com/15677328/234449140-12776a23-3ad0-489e-9925-0b2ee818bf92.png">
 
 > As you can see, the preview sketch does not contain the 'canvas', that's why we said the 'canvas' is not required.
 > 
@@ -196,11 +198,11 @@ Once you are satisfied with your wonderful sketch, click the `Finish` button on 
 
 After inputing some related texts, you can scroll down the `Image Translation` panel and click the `Translate` button:
 
-![image-translation-submit](./static/images/sketch3.png)
+<img width="942" alt="sketch3" src="https://user-images.githubusercontent.com/15677328/234449154-0af1695b-ff72-4319-9444-e0c4f1f6e579.png">
 
 And the result should be poped up in a few seconds:
 
-![image-translation-result](./static/images/sketch4.jpg)
+![sketch4](https://user-images.githubusercontent.com/15677328/234449174-d9c08c12-172f-4e92-93dd-b4f97e743b36.jpg)
 
 Not bad!
 
@@ -208,19 +210,19 @@ Not bad!
 
 You don't actually need to worry whether your drawings could be recognized or not - it turns out that Stable Diffusion is pretty capable of recognizing them 😆:
 
-![image-translation-wild](./static/images/sketch5.jpg)
+![sketch5](https://user-images.githubusercontent.com/15677328/234449185-7ec45190-427e-4186-a1a5-a1ff67e32e39.jpg)
 
 ### General Image to Image translation
 
 Although I'm using a built-in sketch-to-image to illustrate the concepts, the `Image Translation` is in fact a general `img2img` technique, so you can actually apply it to any images. For instance, you can apply it to the generated image:
 
-![image-translation-general](./static/images/sketch6.jpg)
+![sketch6](https://user-images.githubusercontent.com/15677328/234449198-5dd1bba8-3016-4317-a2e7-3bcaf99d1bf9.jpg)
 
 Seems that more details are added!
 
 With this technique, you can actually upload your own images (for instance, the paintings that are drawn by kids), and turn them into an 'art piece':
 
-![image-translation-general](./static/images/img2img.jpg)
+![img2img](https://user-images.githubusercontent.com/15677328/234449231-1ccab684-57cb-45f3-b739-def7b69b52d1.jpg)
 
 ## Generate Circular (Tiling) Textures
 
@@ -231,37 +233,37 @@ With this technique, you can actually upload your own images (for instance, the 
 
 So what are circular textures? Circular textures are images that can be 'tiled' together, and it is easy to specify `carefree-creator` to generate such textures by toggling the corresponding switch:
 
-![circular-textures](./static/images/circular-textures0.jpg)
+![circular-textures0](https://user-images.githubusercontent.com/15677328/234449288-4ff4a41e-08a5-4eb6-9b07-7c22d2a766ac.jpg)
 
 Hmm, nothing special, right? That's because the magic only happens if you 'tile' them together:
 
-![circular-textures-tile](./static/images/circular-textures1.jpg)
+![circular-textures1](https://user-images.githubusercontent.com/15677328/234449307-843600c9-48cf-4c76-8542-dd5e625afc01.jpg)
 
 ## Generate Better Anime images
 
 Thanks to [Waifu Diffusion](https://github.com/harubaru/waifu-diffusion), we are able to generate better anime images by toggling the corresponding switch:
 
-![waifu-diffusion](./static/images/waifu-diffusion.jpg)
+![waifu-diffusion](https://user-images.githubusercontent.com/15677328/234449345-92bc0e77-bba3-4e19-a09f-1756b0739fed.jpg)
 
 ## Negative Prompt
 
 After selecting a **generated** image, we can see a `Negative Prompt` panel on the left:
 
-![negative-prompt](./static/images/negative_prompt0.jpg)
+![negative_prompt0](https://user-images.githubusercontent.com/15677328/234449407-e463063c-85f9-4dab-80f5-757210b920c6.jpg)
 
 Where you can apply negative prompt to the selected image:
 
-![negative-prompt-result](./static/images/negative_prompt1.jpg)
+![negative_prompt1](https://user-images.githubusercontent.com/15677328/234449429-6f49c287-7207-40f0-a1f0-e41e59875f25.jpg)
 
 ## Inspect / Copy / Import Parameters
 
 It's well known that x-Diffusion models need good 'prompts' to generate good images, but what makes good 'prompts' remains mystery. Therefore, we support inspecting parameters of every generated image:
 
-![inspect-parameters](./static/images/inspect-parameters.jpg)
+![inspect-parameters](https://user-images.githubusercontent.com/15677328/234449459-04620ec0-18ca-4a04-b5e5-0fd0269bb97f.jpg)
 
 You can copy the `parameters` with the little `Copy` button, and the copied `parameters` can then be pasted to the `Parameters to Image` panel on the left:
 
-![parameters-to-image](./static/images/parameters-to-image.jpg)
+![parameters-to-image](https://user-images.githubusercontent.com/15677328/234449481-3a03e5da-040c-4dcc-8396-ab737404a818.jpg)
 
 In this way, all the creations will be sharable, reproducible and (sort of) understandable!
 
@@ -298,7 +300,7 @@ If you want to generate some really fancy images (like the ones that fly around 
 
 If you scroll down the `Text to Image` panel, you will see a `Try these out!` section with many 'capsules':
 
-![preset-capsules](./static/images/preset-capsules.jpg)
+![preset-capsules](https://user-images.githubusercontent.com/15677328/234449536-6b47fa3c-58d2-4272-bb2a-4cccee06790e.jpg)
 
 We will generate the corresponding images if you click one of these capsules.
 
@@ -306,7 +308,7 @@ We will generate the corresponding images if you click one of these capsules.
 
 We also provide a Preset Panel on the left (that nice, little, Pokémon-ish icon 🤣):
 
-![preset-panel](./static/images/preset-panel.jpeg)
+![preset-panel](https://user-images.githubusercontent.com/15677328/234449548-74938a9e-d273-4d77-b3d9-c547cea70c16.jpeg)
 
 Currently we only support Generate Cats 🐱, but we will add more in the future (for instance, Generate Dogs 🐶)!
 
@@ -314,7 +316,7 @@ Currently we only support Generate Cats 🐱, but we will add more in the future
 
 We in fact support outpainting algorithm, but I shall be honest: that the Stable Diffusion model is not as good as the DALLE·2 model in this case. So I will simply put a single-image demonstration here:
 
-![outpainting](./static/images/outpainting0.jpeg)
+![outpainting0](https://user-images.githubusercontent.com/15677328/234449567-0cdb70e6-f018-4fdb-81d0-5f05e24dc97f.jpeg)
 
 - **0** - Create an Empty Node and drag it to the area that you want to outpaint on
   - It needs to be placed 'below' the original image. The keyboard shortcut is `ctrl+[` for Windows and `cmd+[` for Mac.
@@ -328,13 +330,13 @@ It is likely that some goofy results will appear 🤣. In this case, you can und
 
 But - there are some tricks here. If you are trying to outpaint a generated image, recall that you can [copy the parameters](#inspect--copy--import-parameters) of every generated image, so why not use exactly the same prompt to outpaint:
 
-![outpainting-with-same-prompt](./static/images/outpainting1.jpg)
+![outpainting1](https://user-images.githubusercontent.com/15677328/234449605-0fbd090f-bbeb-4a7b-b39f-f2913930c8db.jpg)
 
 > That's a REALLY long prompt 😆!
 
 And after a few tries, I get this result:
 
-![outpainting-result](./static/images/outpainting2.jpg)
+![outpainting2](https://user-images.githubusercontent.com/15677328/234449622-022d3666-878f-4d58-bed4-12b746a22c03.jpg)
 
 Still far from good, but it's quite interesting!
 
@@ -347,22 +349,22 @@ Still far from good, but it's quite interesting!
 
 Another interesting feature is that you can do landscape synthesis, similar to `GauGAN`:
 
-![landscape-synthesis-result](./static/images/landscape-synthesis0.jpg)
+![landscape-synthesis0](https://user-images.githubusercontent.com/15677328/234449666-0f70ab62-cb00-467b-a42d-d335469a38ae.jpg)
 
 But again, the result is quite unpredictable, so I will simply put a single-image demonstration here:
 
-![landscape-synthesis](./static/images/landscape-synthesis1.png)
+<img width="1060" alt="landscape-synthesis1" src="https://user-images.githubusercontent.com/15677328/234449681-e9bcba81-c8a7-4f52-8bdc-45f21ee4b73f.png">
 
 - **0** - Click the landscape icon on the toolbar, and you will enter the 'Landscape drawing' mode.
 - **1** - You will draw an area of the landscape per mouse down & mouse up. Before that, you can choose which type of landscape that you are going to draw on the right panel.
 - **2** - You can draw wherever you want on the draw board, but better keep everything together.
 - **3** - Once you are satisfied with your wonderful sketch, click the `Finish` button on the right, your drawing will then turn into a selectable Node, and a `Landscape Synthesis` button will appear on the right:
 
-![landscape-synthesis-submit](./static/images/landscape-synthesis2.png)
+<img width="1059" alt="landscape-synthesis2" src="https://user-images.githubusercontent.com/15677328/234449695-594db9dc-1f05-4c93-a3a6-03c2b6e5109d.png">
 
 Click it, and the result should be poped up in a few seconds:
 
-![landscape-synthesis-submit](./static/images/landscape-synthesis3.jpg)
+![landscape-synthesis3](https://user-images.githubusercontent.com/15677328/234449707-f9aed350-5a21-47fe-b989-a1cc3518c84d.jpg)
 
 Far from good, but not so bad!
 
@@ -370,7 +372,7 @@ Far from good, but not so bad!
 
 The generated image will have the same size as the sketch, so it will be dangerous if you accidentally submit a HUGE sketch without even noticing:
 
-![landscape-synthesis-dangerous](./static/images/landscape-synthesis4.png)
+<img width="729" alt="landscape-synthesis4" src="https://user-images.githubusercontent.com/15677328/234449726-e8de7622-59b9-4e73-a971-970efdc92996.png">
 
 The sketch looks small, but the actual size is `6765.1 x 4501.5`!! This happened because we support global scaling, and some huge stuffs will 'look small' on the draw board.
 
@@ -385,19 +387,19 @@ Apart from the image generating features, we also provided some rather stand-alo
 
 The features listed in this section hide behind that magic-wand-icon on the left:
 
-![image-processing-icon](./static/images/image-processing-icon.jpg)
+![image-processing-icon](https://user-images.githubusercontent.com/15677328/234449786-b2b249b3-eaa0-47a9-a7a8-fb864c1e6dcf.jpg)
 
 ## Super Resolution
 
 Worried that the generated image is not high-res enough? Then our Super Resolution feature can come to rescue:
 
-![super-resolution](./static/images/super-resolution0.png)
+<img width="994" alt="super-resolution0" src="https://user-images.githubusercontent.com/15677328/234449809-810a115b-1c84-431a-8f55-a06063b872f8.png">
 
 There are two buttons: `Super Resolution` and `Super Resolution (Anime)`. They are basically two versions from `Real ESRGAN`, where the former is a 'general' SR solution, and the latter does some optimizations on anime pictures.
 
 By clicking one of these buttons, you will get a high-res image in a few seconds:
 
-![super-resolution](./static/images/super-resolution1.png)
+<img width="993" alt="super-resolution1" src="https://user-images.githubusercontent.com/15677328/234449825-6509b69c-26ca-41e3-b816-3e1bce8ea037.png">
 
 As you can see, the result even looks like a vector graphic, nice!
 
@@ -412,11 +414,11 @@ As you can see, the result even looks like a vector graphic, nice!
 
 Annoyed that only a small part of a generated image is not what you want? Then our Inpainting feature can come to rescue. Let's say we've generated a nice portrait of `hakurei reimu`, but you might notice that there is something weird:
 
-![inpainting-initial](./static/images/inpainting0.jpg)
+![inpainting0](https://user-images.githubusercontent.com/15677328/234449854-d756f42e-08b0-4bdd-9a14-11b5ae75795c.jpg)
 
 So let's use our `brush` tool to 'overwrite' the weird area:
 
-![inpainting-brush](./static/images/inpainting1.jpg)
+![inpainting1](https://user-images.githubusercontent.com/15677328/234449866-b51476b5-4712-4363-885e-9c44cd75c09d.jpg)
 
 - **0** - Click the brush icon on the toolbar, and you will enter the 'brushing' mode.
 - **1** - Trigger the `Use Fill` mode on the right, so it will be convenient to draw areas.
@@ -426,20 +428,20 @@ So let's use our `brush` tool to 'overwrite' the weird area:
 
 After clicking the `Finish` button on the right, the drawing will then turn into a selectable Node, and the `Inpainting` panel on the left can now be utilized:
 
-![inpainting-brush](./static/images/inpainting2.jpg)
+![inpainting2](https://user-images.githubusercontent.com/15677328/234449879-cd0a9e4c-9dc9-410b-a6f2-8eed4b2416f7.jpg)
 
 1. click the `Mark as Inpainting Mask` to mark your drawing as mask.
 2. click the portrait, then click the `Mark as Image` to mark the portrait as background image.
 
 Then the `Inpaint` button should be available, click it and wait for the result:
 
-![inpainting-submit](./static/images/inpainting3.jpg)
+![inpainting3](https://user-images.githubusercontent.com/15677328/234449892-07f6b750-763c-4e77-9d4e-67e391e60b5e.jpg)
 
 Not bad! But can we do something more?
 
 ...Yes! We can apply the `Super Resolution (Anime)` on the inpainted image. And here's the final result:
 
-![inpainting-final](./static/images/inpainting4.jpg)
+![inpainting4](https://user-images.githubusercontent.com/15677328/234449913-a5f3a8c7-cf48-42c5-b6e9-4f377939fbff.jpg)
 
 Not perfect, but I'm pretty satisfied because what I've done is just some simple clicking 😆.
 
@@ -447,7 +449,7 @@ Not perfect, but I'm pretty satisfied because what I've done is just some simple
 
 The Erase & Replace feature utilized the latest SD-inpaiting model, and its usage is almost the same as the [Inpainting](#inpainting) feature, except you need to specify what you want to 'Replace' into the image:
 
-![Erase & Replace](static/images/erase-and-replace.jpg)
+![erase-and-replace](https://user-images.githubusercontent.com/15677328/234449944-755b11d0-3d07-42ed-a686-140c6b8304f3.jpg)
 
 
 # Advanced Usages
@@ -456,7 +458,7 @@ The Erase & Replace feature utilized the latest SD-inpaiting model, and its usag
 
 We now support using your own checkpoints to generate images, if you are using [Local Server](#webui--local-deployment):
 
-![use-local-model0](static/images/use-local-model0.png)
+<img width="241" alt="use-local-model0" src="https://user-images.githubusercontent.com/15677328/234449974-01f05234-ff6f-49fc-af46-d7f33f7d4c41.png">
 
 After you toggled the `Use Local Model` switch, we'll do two things:
 - fetch the available `version`s from your local server.
@@ -466,7 +468,7 @@ The `version` means the backend `algorithm` used behind the features. For exampl
 
 Here's the full list of `version`s:
 
-![use-local-model1](static/images/use-local-model1.png)
+<img width="306" alt="use-local-model1" src="https://user-images.githubusercontent.com/15677328/234449992-785a7a30-4740-4038-828c-ac9a5d5d4f61.png">
 
 > In most cases, we only care about `sd_v1.5` and `sd_anime`.
 
@@ -513,7 +515,7 @@ After you've put the tokens in the `cfcreator/apis/tokens` folder, simply launch
 
 And then you can utilize the loaded tokens directly in the WebUI:
 
-![textual-inversion](static/images/textual-inversion.jpg)
+![textual-inversion](https://user-images.githubusercontent.com/15677328/234450070-348fec60-8f18-4d8c-ab87-950508979aff.jpg)
 
 
 # Installation
@@ -625,7 +627,7 @@ They are currently stored on my poor cloud server, and I'm planning to support s
 
 We will perform an auto-save everytime you make some modifications, and will perform a period saving every minute, to the `localStorage` of your browser. However, I have to admit that they are not as reliable as it should be, so you can download the whole project to your own machines:
 
-![download-project](./static/images/download-project.jpg)
+![download-project](https://user-images.githubusercontent.com/15677328/234450141-0f5674e8-1cc0-47d9-bbe5-2292d8d3e293.jpg)
 
 This will download a `.noli` file, which contains all the information you need to fully reconstruct the current draw board. You can then import these `.noli` files later with the `Import Project` menu option (right above the `Download Project` option).
 
@@ -707,7 +709,7 @@ It will **ALWAYS** be **FREE** if:
 
 For the second situation, if more and more people are using this project, you might be waiting longer and longer. You can inspect where the positions of your tasks are in the waiting queue here:
 
-![pending-panel](./static/images/pending-panel.png)
+<img width="358" alt="pending-panel" src="https://user-images.githubusercontent.com/15677328/234450198-22ea6408-bf08-42bd-9ba3-811101ee2203.png">
 
 The number after `pending` will be the position. If it is ridiculously large... Then you may try [local deployment](#webui--local-deployment), or some business will go on (accounts, charges for dedicated cloud servers, etc) 🤣.
 
